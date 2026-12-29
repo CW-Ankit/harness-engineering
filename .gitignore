@@ -1,0 +1,51 @@
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Dependencies and package-manager caches
+node_modules/
+.pnp.*
+.yarn/cache/
+.npm/
+.pnpm-store/
+vendor/
+
+# Python artifacts and virtual environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+htmlcov/
+
+# Build output and test coverage
+dist/
+build/
+target/
+coverage/
+*.tsbuildinfo
+
+# Logs, temporary files, and local databases
+*.log
+*.tmp
+*.swp
+*.sqlite
+*.sqlite3
+
+# Local agent runs and generated artifacts
+.agent-runs/
+.harness-cache/
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.code-workspace
